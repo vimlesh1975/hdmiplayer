@@ -1,0 +1,32 @@
+html,
+body {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  overflow: hidden;
+  background: #000000;
+  cursor: none;
+}
+
+video {
+  width: 100vw;
+  height: 100vh;
+  display: block;
+  background: #000000;
+  object-fit: contain;
+}
+
+.fallback {
+  position: fixed;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: rgba(255, 255, 255, 0.72);
+  font-family: "Segoe UI", Arial, sans-serif;
+  font-size: 22px;
+  background: #000000;
+}
+
+.fallback.is-hidden {
+  display: none;
+}
