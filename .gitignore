@@ -1,4 +1,9 @@
 node_modules/
 dist/
+bin/Debug/
+bin/Release/
+obj/
+tools/*.exe
+*.user
 *.log
 .DS_Store
